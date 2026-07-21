@@ -1,0 +1,73 @@
+# ── Secrets & credentials (never commit) ─────────────────────
+*.pem
+*.key
+*.gpg
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*secret*
+*token*
+*.credentials
+*password*
+kwalletd/
+kdeconnect/*.pem
+kdeconnect/certificate*
+kdeconnect/trusted_devices
+
+# ── Caches, indexes, state ───────────────────────────────────
+*.cache
+*.tbcache
+*.log
+*.old
+*.old.*
+*.tmp
+*.swp
+*.bak
+*~
+*.lock
+*.pid
+*.sqlite
+*.sqlite-*
+Cache/
+CachedData/
+GPUCache/
+Code Cache/
+GrShaderCache/
+ShaderCache/
+blob_storage/
+Crashpad/
+Crash Reports/
+Service Worker/
+Session Storage/
+Local Storage/
+IndexedDB/
+History
+workspaceStorage/
+globalStorage/
+.baloo/
+baloo/
+
+# ── Machine-specific / regenerated ───────────────────────────
+kwinoutputconfig.json
+ktimezonedrc
+kconf_updaterc
+partitionmanagerrc
+*.default-release/
+*staterc
+
+# ── Large downloadable artifacts (install via packages) ──────
+*.tgz
+*.tar.gz
+*.zip
+*.rar
+*.AppImage
+node_modules/
+__pycache__/
+.venv/
+virtualenv/
+
+# ── OS noise ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Trash/

@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────────────────────
+# AUR packages (installed with an AUR helper: paru/yay -S --needed)
+# Curated from the configuration files present in this repo.
+# Regenerate the authoritative list on your machine with:
+#   pacman -Qqem   (foreign/AUR packages)
+# ─────────────────────────────────────────────────────────────
+
+# AUR helper (install one; the installer bootstraps 'paru' if none found)
+paru-bin
+
+# --- Tools referenced by this config ---
+kde-material-you-colors      # dynamic Material-You theming (autostart + config)
+konsave                       # KDE profile save/restore (profiles included)
+tmuxai                        # AI tmux assistant (config included)
+libinput-gestures            # touchpad gestures (libinput-gestures.conf)
+
+# --- Editors (optional; comment out any you don't use) ---
+visual-studio-code-bin
+# cursor-bin
+# void-bin
+
+# --- Icon / GTK themes referenced by the setup (optional) ---
+whitesur-icon-theme
+whitesur-gtk-theme
+# colorflow-icon-theme
+
+# --- Terminal (optional) ---
+# warp-terminal-bin
