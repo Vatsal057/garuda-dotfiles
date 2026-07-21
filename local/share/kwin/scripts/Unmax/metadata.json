@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Name": "Unmax",
+    "Description": "Unmaximize, untile, or minimize windows by pressing meta+down",
+    "Icon": "preferences-system-windows",
+    "Authors": [
+      {
+        "Email": "nabaxo@gmail.com",
+        "Name": "nabaxo"
+      }
+    ],
+    "Id": "Unmax",
+    "Version": "1.0",
+    "License": "GPLv3",
+    "Website": "https://github.com/username/myscript"
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "KPackageStructure": "KWin/Script"
+}

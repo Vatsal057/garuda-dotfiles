@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "adolfo.librepixels.com",
+                "Name": "zayronxio"
+            }
+        ],
+        "Id": "Cat.OnRock",
+        "License": "gpl3.0",
+        "Name": "Cat.OnRock",
+        "Name[x-test]": "xxCat.OnRockxx"
+        }
+    }
+

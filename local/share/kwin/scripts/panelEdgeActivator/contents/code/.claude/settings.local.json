@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(plasmashell:*)",
+      "Bash(kf5-config:*)",
+      "Bash(qdbus:*)",
+      "Bash(journalctl:*)",
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}

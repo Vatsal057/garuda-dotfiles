@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="fontSize" type="Int">
+      <label>Font size percentage (relative to default)</label>
+      <default>110</default>
+      <min>60</min>
+      <max>200</max>
+    </entry>
+    
+    <entry name="fontWeight" type="String">
+      <label>Font weight</label>
+      <default>Medium</default>
+    </entry>
+    
+    <entry name="updateInterval" type="Int">
+      <label>Update interval in seconds</label>
+      <default>5</default>
+      <min>1</min>
+      <max>60</max>
+    </entry>
+    
+    <entry name="customColors" type="Bool">
+      <label>Use custom colors</label>
+      <default>false</default>
+    </entry>
+    
+    <entry name="lowBatteryColor" type="Color">
+      <label>Low battery color</label>
+      <default>#ff4444</default>
+    </entry>
+    
+    <entry name="mediumBatteryColor" type="Color">
+      <label>Medium battery color</label>
+      <default>#ffaa00</default>
+    </entry>
+    
+    <entry name="normalBatteryColor" type="Color">
+      <label>Normal battery color</label>
+      <default>#ffffff</default>
+    </entry>
+  </group>
+</kcfg>

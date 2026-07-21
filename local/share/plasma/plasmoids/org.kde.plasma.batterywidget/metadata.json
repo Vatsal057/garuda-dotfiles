@@ -1,0 +1,29 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "user@example.com",
+                "Name": "Battery Widget Author"
+            }
+        ],
+        "Category": "System Information",
+        "EnabledByDefault": "true",
+        "Description": "Simple battery percentage display widget",
+        "Icon": "speedometer",
+        "Id": "org.kde.plasma.batterywidget",
+        "License": "GPL-2.0+",
+        "Name": "Power and Battery Percentage",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-KDE-ParentApp": "",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-RemoteLocation": "",
+    "X-Plasma-NotificationAreaCategory": "Hardware",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.battery.custom"
+    ],
+    "X-KDE-SystemTrayItemPriority": "10",
+    "KPackageStructure": "Plasma/Applet"
+}
