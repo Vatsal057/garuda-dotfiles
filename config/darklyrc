@@ -1,0 +1,17 @@
+[Common]
+CornerRadius=8
+OutlineCloseButton=true
+
+[Style]
+DolphinSidebarOpacity=70
+MenuBarOpacity=60
+MenuOpacity=70
+TabUseBrighterCloseIcon=true
+TabsHeight=-20
+ToolBarDrawItemSeparator=true
+ToolBarOpacity=51
+WidgetToolBarShadow=true
+
+[Windeco]
+DrawBorderOnMaximizedWindows=true
+TitleAlignment=AlignCenterFullWidth

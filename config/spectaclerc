@@ -1,0 +1,10 @@
+[Annotations]
+annotationToolType=10
+
+[ImageSave]
+imageSaveLocation=file:///SafeVault/Vatsal/Pictures/Screenshots
+lastImageSaveLocation=file:///SafeVault/Vatsal/Pictures/Screenshots/Screenshot_20260109_232816.png
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts

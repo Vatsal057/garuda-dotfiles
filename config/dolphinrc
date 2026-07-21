@@ -1,0 +1,64 @@
+[$Version]
+update_info=dolphin_directorysizemode.upd:convert-directorysizecount-to-directorysizemode
+
+[CompactMode]
+IconSize=80
+
+[DetailsMode]
+IconSize=256
+PreviewSize=16
+
+[ExtractDialog]
+1920x1080 screen: Height=1048
+1920x1080 screen: Width=954
+DirHistory[$e]=/SafeVault/Vatsal/Videos/
+
+[FileDialogSize]
+1920x1080 screen: Height=569
+1920x1080 screen: Width=816
+
+[General]
+AutoExpandFolders=false
+BrowseThroughArchives=true
+ConfirmClosingMultipleTabs=false
+DynamicView=true
+GlobalViewProps=false
+OpenExternallyCalledFolderInNewTab=false
+ShowCopyMoveMenu=true
+ShowFullPath=true
+ShowStatusBar=FullWidth
+ShowToolTips=true
+ShowZoomSlider=true
+UseTabForSwitchingSplitView=true
+Version=202
+ViewPropsTimestamp=2024,9,17,22,34,21.868
+
+[IconsMode]
+IconSize=48
+PreviewSize=112
+
+[InformationPanel]
+dateFormat=ShortFormat
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[MainWindow][Toolbar mainToolBar]
+ToolButtonStyle=IconOnly
+
+[Notification Messages]
+warnAboutRisksBeforeActingAsAdmin=false
+
+[PreviewSettings]
+Plugins=appimagethumbnail,audiothumbnail,directorythumbnail,imagethumbnail,jpegthumbnail,rawthumbnail,svgthumbnail,ffmpegthumbs
+
+[Toolbar mainToolBar]
+ToolButtonStyle=IconOnly
+
+[ViewPropertiesDialog]
+1920x1080 screen: Height=548
+1920x1080 screen: Width=399

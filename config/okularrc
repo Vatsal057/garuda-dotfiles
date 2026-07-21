@@ -1,0 +1,30 @@
+[Desktop Entry]
+FullScreen=false
+shouldShowMenuBarComingFromFullScreen=false
+shouldShowToolBarComingFromFullScreen=true
+
+[General]
+LockSidebar=true
+ShowSidebar=false
+
+[Recent Files]
+File1[$e]=$HOME/Downloads/DocScanner 30-Dec-2025 01-30 AM (1).pdf
+File10[$e]=$HOME/Downloads/verify.pdf
+File2[$e]=$HOME/Downloads/IPR UNIT 1.pdf
+File3[$e]=$HOME/Downloads/IPR UNIT 2.pdf
+File4[$e]=$HOME/Downloads/Research_on_Air_Quality_Analysis_Based_on_Cluster_.pdf
+File5[$e]=$HOME/Downloads/Research paper ideas.pdf
+File6[$e]=$HOME/Downloads/Games and Agents Designing Intelligent Gameplay.pdf
+File7[$e]=$HOME/Downloads/Vatsal(25ETCS115018)_Nancy(25ETCS126011)_1.pdf
+File8[$e]=$HOME/Downloads/Assignments-DataMining-2025.pdf
+File9[$e]=$HOME/Desktop/Artificial_Intelligence_Question_Bank.pdf
+Name1[$e]=DocScanner 30-Dec-2025 01-30 AM (1).pdf
+Name10[$e]=verify.pdf
+Name2[$e]=IPR UNIT 1.pdf
+Name3[$e]=IPR UNIT 2.pdf
+Name4[$e]=Research_on_Air_Quality_Analysis_Based_on_Cluster_.pdf
+Name5[$e]=Research paper ideas.pdf
+Name6[$e]=Games and Agents Designing Intelligent Gameplay.pdf
+Name7[$e]=Vatsal(25ETCS115018)_Nancy(25ETCS126011)_1.pdf
+Name8[$e]=Assignments-DataMining-2025.pdf
+Name9[$e]=Artificial_Intelligence_Question_Bank.pdf

@@ -1,0 +1,13 @@
+[/SafeVault/.Trash-1000]
+Days=7
+LimitReachedAction=0
+Percent=10
+UseSizeLimit=true
+UseTimeLimit=false
+
+[__HOME__/.local/share/Trash]
+Days=7
+LimitReachedAction=0
+Percent=10
+UseSizeLimit=true
+UseTimeLimit=false

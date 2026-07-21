@@ -1,0 +1,9 @@
+[ExtractDialog]
+DirHistory[$e]=$HOME/Downloads/,/SafeVault/Vatsal/Videos/
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[MainWindow]
+StatusBar=Disabled

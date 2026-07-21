@@ -1,0 +1,12 @@
+[Unit]
+Description=Auto-extract archives in Downloads folder
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/auto_extract
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

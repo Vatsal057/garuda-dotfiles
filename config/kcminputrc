@@ -1,0 +1,20 @@
+[Keyboard]
+KeyRepeat=repeat
+NumLock=0
+RepeatDelay=250
+RepeatRate=25
+
+[Libinput][1386][20816][Wacom Pen and multitouch sensor Pen]
+TabletToolRelativeMode=false
+
+[Libinput][2][14][ETPS/2 Elantech Touchpad]
+NaturalScroll=true
+PointerAcceleration=0.000
+ScrollFactor=0.75
+TapDragLock=false
+
+[Libinput][2][14][ETPS/2 Elantech TrackPoint]
+ScrollFactor=0.5
+
+[Mouse]
+cursorTheme=catppuccin-mocha-mauve-cursors

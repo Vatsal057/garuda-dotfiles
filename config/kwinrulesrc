@@ -1,0 +1,65 @@
+[2ac42052-0f13-47cf-a06e-f7ae34c153f7]
+Description=Add Transparency
+opacityactive=82
+opacityactiverule=2
+opacityinactive=82
+opacityinactiverule=2
+wmclasscomplete=true
+
+[43186455-1ed0-443b-83fb-e05dc81b54b0]
+Description=Window settings for org.kde.plasmashell
+opacityactiverule=2
+opacityinactiverule=2
+title=Desktop Folder Settings
+types=1
+wmclass=plasmashell org.kde.plasmashell
+wmclasscomplete=true
+wmclassmatch=1
+
+[861cfb2f-2372-418e-b30f-26fc1bde6e8c]
+Description=Window settings for org.kde.gwenview
+Enabled=false
+opacityactiverule=2
+opacityinactiverule=2
+title=KbHOj1Bo-Coloriage-Pixel-Art-36.webp - 2912x1632 - 33% — Gwenview
+types=1
+wmclass=gwenview org.kde.gwenview
+wmclasscomplete=true
+wmclassmatch=1
+
+[General]
+count=7
+rules=e7bd6096-1e58-4f19-9b0d-6d560f765d1c,861cfb2f-2372-418e-b30f-26fc1bde6e8c,43186455-1ed0-443b-83fb-e05dc81b54b0,ac4ae632-7bda-4602-b5dc-ea11046cc82f,2ac42052-0f13-47cf-a06e-f7ae34c153f7,b1769020-2077-4950-adac-9d71d0025347,ea4ae965-34c9-4f2c-a29d-6173af6caf35
+
+[ac4ae632-7bda-4602-b5dc-ea11046cc82f]
+Description=Window settings for mpv
+Enabled=false
+opacityactiverule=2
+opacityinactiverule=2
+types=1
+wmclass=mpv
+wmclassmatch=1
+
+[b1769020-2077-4950-adac-9d71d0025347]
+Description=Exceptions in transparency
+opacityactiverule=2
+opacityinactiverule=2
+wmclass=plasmashell plasmashell
+wmclasscomplete=true
+wmclassmatch=1
+
+[e7bd6096-1e58-4f19-9b0d-6d560f765d1c]
+Description=Window settings for org.kde.dragonplayer
+opacityactiverule=2
+opacityinactiverule=2
+title=Game.Of.Thrones.S05E02.The.House.Of.Black.And.White.720p.x264.BluRay.Hindi.English.Esubs.MoviesMod.org — Dragon Player
+types=1
+wmclass=dragon org.kde.dragonplayer
+wmclasscomplete=true
+wmclassmatch=1
+
+[ea4ae965-34c9-4f2c-a29d-6173af6caf35]
+Description=Hide title bar
+noborder=true
+noborderrule=2
+wmclasscomplete=true
