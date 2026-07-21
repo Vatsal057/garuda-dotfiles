@@ -1,0 +1,68 @@
+[Application settings for org.kde.konsole]
+Description=Application settings for org.kde.konsole
+noborder=true
+noborderrule=3
+opacityactive=87
+opacityactiverule=2
+opacityinactive=87
+opacityinactiverule=2
+wmclass=konsole org.kde.konsole
+wmclasscomplete=true
+
+[Window settings for Vlc]
+Description=Window settings for Vlc
+clientmachine=localhost
+opacityactiverule=2
+title=VLC (TopWindow)
+types=32
+wmclass=vlc Vlc
+wmclasscomplete=true
+wmclassmatch=1
+
+[Window settings for com.github.rafostar.Clapper]
+Description=Window settings for com.github.rafostar.Clapper
+opacityactiverule=2
+title=MoviesMod.Net.In | One Cut Of The Dead 2017 1080p BluRay English ESubs - MoviesMod.Net.In
+types=1
+wmclass=clapper com.github.rafostar.Clapper
+wmclasscomplete=true
+wmclassmatch=1
+
+[Window settings for org.kde.dolphin]
+Description=Window settings for org.kde.dolphin
+noborderrule=3
+title=Home — Dolphin
+types=1
+wmclass=dolphin org.kde.dolphin
+wmclasscomplete=true
+wmclassmatch=1
+
+[Window settings for org.kde.gwenview]
+Description=Window settings for org.kde.gwenview
+opacityactiverule=2
+title=bsod.png - 1920x1080 - 29% — Gwenview
+types=1
+wmclass=gwenview org.kde.gwenview
+wmclasscomplete=true
+wmclassmatch=1
+
+[Window settings for org.kde.haruna]
+Description=Window settings for org.kde.haruna
+opacityactiverule=2
+title=Haruna
+types=1
+wmclass=haruna org.kde.haruna
+wmclasscomplete=true
+wmclassmatch=1
+
+[Window settings for vlc]
+Description=Window settings for vlc
+clientmachine=localhost
+opacityactiverule=2
+opacityinactiverule=2
+title=KatmovieHD.Pw - VLC media player
+types=1
+windowrole=vlc-main
+windowrolematch=1
+wmclass=vlc
+wmclassmatch=1

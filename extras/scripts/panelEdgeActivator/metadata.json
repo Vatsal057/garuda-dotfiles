@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Name": "Panel Edge Activator",
+        "Description": "Activate panel using screen edges - triggers the same action as Meta+Shift+P shortcut",
+        "Icon": "preferences-desktop-effect",
+        "Authors": [
+            {
+                "Email": "user@example.com",
+                "Name": "KWin User"
+            }
+        ],
+        "Id": "panelEdgeActivator",
+        "Version": "1.0",
+        "License": "GPLv3",
+        "Website": ""
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
+    "X-KWin-Border-Activate": true,
+    "KPackageStructure": "KWin/Script"
+}

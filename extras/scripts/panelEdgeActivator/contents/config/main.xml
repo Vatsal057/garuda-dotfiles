@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name="kwinrc"/>
+
+    <group name="Script-panelEdgeActivator">
+        <entry name="screenEdge" type="Int">
+            <label>Screen Edge</label>
+            <tooltip>Which screen edge should activate the panel</tooltip>
+            <default>4</default> <!-- ElectricBottom = 4 -->
+        </entry>
+        <entry name="topShortcut" type="String">
+            <label>Top Shortcut Name</label>
+            <tooltip>The D-Bus shortcut name to trigger for top edges (e.g., 'activate widget 95')</tooltip>
+            <default>activate widget 95</default>
+        </entry>
+        <entry name="bottomShortcut" type="String">
+            <label>Bottom Shortcut Name</label>
+            <tooltip>The D-Bus shortcut name to trigger for bottom edges (e.g., 'activate widget 200')</tooltip>
+            <default>activate widget 200</default>
+        </entry>
+    </group>
+</kcfg>

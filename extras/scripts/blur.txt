@@ -1,0 +1,11 @@
+jetbrains-pycharm
+konsole
+systemsettings
+microsoft-edge
+dolphin
+code
+org.freedesktop.impl.portal.desktop.kde
+msedge-_cadlkienfkclaiaibeoongdcgmdikeeg-Default
+gwenview
+msedge
+edge

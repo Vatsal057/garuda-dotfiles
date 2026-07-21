@@ -1,0 +1,268 @@
+touchpad:
+  speed:
+    swipe_threshold: 10
+
+
+  gestures:
+    #################################################
+    # 🔹 FOUR-FINGER GESTURES
+    #################################################
+
+    # Four-finger pinch in → Meta key (Overview)
+    - type: pinch
+      direction: in
+      fingers: 4
+      actions:
+        - on: begin
+          input:
+            - keyboard: [ leftmeta ]
+
+    # Four-finger pinch out → Show Desktop
+    - type: pinch
+      direction: out
+      fingers: 4
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Show Desktop
+
+    # Four-finger click → Launch KRunner
+    - type: click
+      fingers: 4
+      actions:
+        - on: begin
+          command: krunner
+
+
+
+    # Four-finger swipe down (slow) → Fullscreen/Minimize based on state
+    - type: swipe
+      fingers: 4
+      direction: down
+      speed: slow
+      actions:
+        # If Fullscreened → Restore
+        - on: begin
+          plasma_shortcut: kwin,Window Fullscreen
+          block_other: true
+          conditions:
+            - $window_fullscreen == true
+
+        # If Restored → Minimize
+        - on: begin
+          plasma_shortcut: kwin,Window Minimize
+          conditions:
+            - $window_fullscreen == false
+            - $window_maximized == false
+            - $keyboard_modifiers contains ctrl
+
+    # Four-finger swipe up (slow) → Fullscreen (if not already Fullscreened)
+    - type: swipe
+      fingers: 4
+      direction: up
+      speed: slow
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Window Fullscreen
+          conditions:
+            - $window_fullscreen == false
+            - $keyboard_modifiers contains ctrl
+
+
+
+    # Four-finger swipe down (slow) → Fullscreen/Minimize based on state
+    - type: swipe
+      fingers: 4
+      direction: down
+      speed: slow
+      actions:
+        # If maximized → Minimize
+        - on: begin
+          plasma_shortcut: kwin,Window Maximize
+          block_other: true
+          conditions:
+            - $window_maximized == true
+
+
+        # If not Fullscreen → Fullscreen
+        - on: begin
+          plasma_shortcut: kwin,Window Minimize
+          conditions:
+            - $window_fullscreen == false
+            - $window_maximized == false
+
+    # Four-finger swipe up (slow) → Maximize (if not already maximized)
+    - type: swipe
+      fingers: 4
+      direction: up
+      speed: slow
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Window Maximize
+          conditions:
+            - $window_maximized == false
+
+        - on: begin
+          plasma_shortcut: kwin,Window Fullscreen
+          conditions:
+            - $window_maximized == true
+
+
+    # Four-finger swipe down (fast) → Open Dolphin
+    - type: swipe
+      direction: down
+      speed: fast
+      conditions:
+        - $fingers == 4
+      actions:
+        - on: begin
+          input:
+            - keyboard: [ leftmeta+e ]
+
+    # Four-finger swipe up (fast) → Open terminal
+    - type: swipe
+      direction: up
+      speed: fast
+      conditions:
+        - $fingers == 4
+      actions:
+        - on: begin
+          input:
+            - keyboard: [ leftctrl+leftalt+t ]
+
+
+    #################################################
+    # 🔹 THREE-FINGER GESTURES
+    #################################################
+
+    # Three-finger click → Close Window
+    - type: click
+      fingers: 3
+      actions:
+        - on: end
+          plasma_shortcut: kwin,Window Close
+
+    # Three-finger press (Edge only) → Close current tab
+    - type: press
+      conditions:
+        - $fingers == 3
+        - $window_class == microsoft-edge
+      actions:
+        - on: begin
+          input:
+            - keyboard: [ leftctrl+w ]
+
+
+    # # Three-finger swipe left ↔ right (general, bottom-half) → Alt+Tab switcher
+    # - type: swipe
+    #   direction: left_right
+    #   conditions:
+    #     - $fingers == 3
+    #     - $keyboard_modifiers == leftctrl
+
+    #   actions:
+    #       - on: begin
+    #         input:
+    #           - keyboard: [ +leftalt, tab ]   # Open switcher
+    #       - on: update
+    #         interval: -30
+    #         input:
+    #           - keyboard: [ left ]             # Backward
+    #       - on: update
+    #         interval: 30t
+    #         input:
+    #           - keyboard: [ right ]            # Forward
+    #       - on: end_cancel
+    #         input:
+    #           - keyboard: [ -leftalt ]        # Release Meta
+    # Three-finger swipe left ↔ right (general, top-half) → Meta+Tab switcher
+    - type: swipe
+      conditions:
+        - $fingers == 3
+        # - $finger_1_position_percentage_y <= 0.6
+
+
+      gestures:
+      - direction: left_right
+        actions:
+          - on: begin
+            input:
+              - keyboard: [ +leftmeta, tab ]   # Open switcher
+          - on: update
+            interval: -30
+            input:
+              - keyboard: [ left ]             # Backward
+          - on: update
+            interval: 30
+            input:
+              - keyboard: [ right ]            # Forward
+          - on: end_cancel
+            input:
+              - keyboard: [ -leftmeta ]        # Release Meta
+
+
+      # - direction: left
+      #   speed: fast
+      #   actions:
+      #     - on: begin
+      #       input:
+      #         - keyboard: [ leftmeta+leftshift+tab ]   # Backward
+      # - direction: right
+      #   speed: fast
+      #   actions:
+      #       - on: begin
+      #         input:
+      #           - keyboard: [ leftmeta+tab ]             # Forward
+
+
+
+    # Three-finger swipe down → Exit Overview
+    - type: swipe
+      direction: down
+      conditions:
+        - $fingers == 3
+        - $plasma_overview_active == true
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Overview
+
+    # Three-finger swipe down → Minimize All
+    - type: swipe
+      direction: down
+      id: minimize_all
+      conditions:
+        - $fingers == 3
+        - $last_trigger_id != minimize_all
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,MinimizeAll
+
+    # Three-finger swipe up → Restore from Minimize All
+    - type: swipe
+      direction: up
+      conditions:
+        - $fingers == 3
+        - $last_trigger_id == minimize_all
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,MinimizeAll
+
+    # Three-finger swipe up → Enter Overview
+    - type: swipe
+      direction: up
+      conditions:
+        - $fingers == 3
+        - $plasma_overview_active == false
+      actions:
+        - on: begin
+          plasma_shortcut: kwin,Overview
+
+    # Three-finger swipe up (inside Overview) → Close windows (Meta+Shift+W)
+    - type: swipe
+      direction: up
+      conditions:
+        - $fingers == 3
+        - $plasma_overview_active == true
+      actions:
+        - on: begin
+          input:
+            - keyboard: [ leftmeta+leftshift+w ]

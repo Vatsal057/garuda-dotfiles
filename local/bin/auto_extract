@@ -1,0 +1,21 @@
+#!/bin/bash
+
+inotifywait -m -e close_write -e moved_to --format '%w%f' "$HOME/Downloads" | while read NEWFILE; do
+    case "$NEWFILE" in
+        *.zip)
+            unzip -o "$NEWFILE" -d "$HOME/Downloads" >/dev/null 2>&1
+            ;;
+        *.tar.gz)
+            tar -xzf "$NEWFILE" -C "$HOME/Downloads" >/dev/null 2>&1
+            ;;
+        *.tar.xz)
+            tar -xJf "$NEWFILE" -C "$HOME/Downloads" >/dev/null 2>&1
+            ;;
+        *.rar)
+            unrar x "$NEWFILE" "$HOME/Downloads" >/dev/null 2>&1
+            ;;
+    esac
+done
+
+
+
