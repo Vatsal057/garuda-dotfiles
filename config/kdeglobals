@@ -1,0 +1,191 @@
+[ColorEffects:Disabled]
+ChangeSelectionColor=
+Color=#211d12
+ColorAmount=0.5
+ColorEffect=3
+ContrastAmount=0
+ContrastEffect=0
+Enable=
+IntensityAmount=0
+IntensityEffect=0
+
+[ColorEffects:Inactive]
+ChangeSelectionColor=true
+Color=#0d0b04
+ColorAmount=0.025
+ColorEffect=0
+ContrastAmount=0.1
+ContrastEffect=0
+Enable=true
+IntensityAmount=0
+IntensityEffect=0
+
+[Colors:Button]
+BackgroundAlternate=#4a4433
+BackgroundNormal=#2e2a1e
+DecorationFocus=#e5c44d
+DecorationHover=#e5c44d
+ForegroundActive=#eae2d0
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#eae2d0
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[Colors:Complementary]
+BackgroundAlternate=#151107
+BackgroundNormal=#211d12
+DecorationFocus=#e5c44d
+DecorationHover=#e5c44d
+ForegroundActive=#eae2d0
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#d0c6ae
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[Colors:Header]
+BackgroundAlternate=#211d12
+BackgroundNormal=#211d12
+DecorationFocus=#e5c44d
+DecorationHover=#e5c44d
+ForegroundActive=#eae2d0
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#d0c6ae
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[Colors:Header][Inactive]
+BackgroundAlternate=#211d12
+BackgroundNormal=#211d12
+DecorationFocus=#e5c44d
+DecorationHover=#e5c44d
+ForegroundActive=#eae2d0
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#d0c6ae
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[Colors:Selection]
+BackgroundAlternate=#e5c44d
+BackgroundNormal=#e5c44d
+DecorationFocus=#e5c44d
+DecorationHover=#d6c695
+ForegroundActive=#3b2f00
+ForegroundInactive=#3b2f00
+ForegroundLink=#004b73
+ForegroundNegative=#920023
+ForegroundNeutral=#753400
+ForegroundNormal=#3b2f00
+ForegroundPositive=#005228
+ForegroundVisited=#74009f
+
+[Colors:Tooltip]
+BackgroundAlternate=#4a4433
+BackgroundNormal=#211d12
+DecorationFocus=#e5c44d
+DecorationHover=#e5c44d
+ForegroundActive=#eae2d0
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#eae2d0
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[Colors:View]
+BackgroundAlternate=#211d12
+BackgroundNormal=#151107
+DecorationFocus=#e5c44d
+DecorationHover=#715d00
+ForegroundActive=#eae2d0
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#eae2d0
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[Colors:Window]
+BackgroundAlternate=#4a4433
+BackgroundNormal=#211d12
+DecorationFocus=#e5c44d
+DecorationHover=#e5c44d
+ForegroundActive=#8bc9ff
+ForegroundInactive=#98907b
+ForegroundLink=#8bc9ff
+ForegroundNegative=#ffb3b4
+ForegroundNeutral=#ffb286
+ForegroundNormal=#d0c6ae
+ForegroundPositive=#00e479
+ForegroundVisited=#ebb2ff
+
+[General]
+BrowserApplication=google-chrome.desktop
+ColorScheme=MaterialYouDark
+ColorSchemeHash=a690047a962153f5b1a25a6e608eb8737087c019
+UseSystemBell=true
+fixed=Liberation Mono,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+font=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+menuFont=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+toolBarFont=Inter,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+
+[Icons]
+Theme=WhiteSur-purple-dark
+
+[KDE]
+AnimationDurationFactor=1.414213562373095
+DndBehavior=MoveIfSameDevice
+LookAndFeelPackage=Mokka
+ShowDeleteCommand=true
+widgetStyle=Darkly
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=false
+Decoration position=2
+Preview Width=228
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=true
+Show Speedbar=true
+Show hidden files=false
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=142
+View Style=Simple
+
+[KShortcutsDialog Settings]
+Dialog Size=600,480
+
+[PreviewSettings]
+EnableRemoteFolderThumbnail=false
+MaximumRemoteSize=0
+
+[Shortcuts]
+ShowMenubar=; Ctrl+M
+
+[WM]
+activeBackground=55,50,38
+activeBlend=252,252,252
+activeFont=Inter,10,-1,5,75,0,0,0,0,0,Bold
+activeForeground=234,226,208
+inactiveBackground=83,73,34
+inactiveBlend=161,169,177
+inactiveForeground=243,226,174
